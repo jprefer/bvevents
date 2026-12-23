@@ -1,335 +1,228 @@
 <!DOCTYPE html>
-<html class="wide wow-animation" lang="en">
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L9RVED7CXD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L9RVED7CXD');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact BV Events Group | Association Administration and Event Planning</title>
+  <meta name="description" content="Contact BV Events Group, Miami Beach, to talk about association administration or event planning. Call 786-401-4343 or send us a note.">
+  <link rel="canonical" href="https://www.bveventsgroup.com/contact-us.html">
+  <meta property="og:title" content="Contact BV Events Group | Association Administration and Event Planning">
+  <meta property="og:description" content="Contact BV Events Group, Miami Beach, to talk about association administration or event planning. Call 786-401-4343 or send us a note.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.bveventsgroup.com/contact-us.html">
+  <meta property="og:image" content="https://www.bveventsgroup.com/images/belavie.png">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-  <head>
-  
-  <!-- For Form -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
-    <script type="text/javascript">
-        $(document).ready(function() {
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 
-            $("#submit").click(function(e) {
-                e.preventDefault();
+  <style>
+    :root {
+      --ink: #231b1a; --rose: #84635d; --rose-dark: #6b4f4a; --blush: #f1e7e7; --blush-soft: #f8f2f2;
+      --green: #50ba87; --rule: #e2d5d3; --muted: #5f5250; --on-night: #ffffff; --on-night-muted: #f8eeee;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --wrap: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    html, body { overflow-x: clip; }
+    body { margin: 0; font-family: var(--sans); font-size: 1rem; line-height: 1.65; color: var(--ink); background: #fff; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
+    :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: #fff; color: var(--ink); padding: .75rem 1rem; z-index: 10; }
+    .skip:focus { left: 0; }
 
-                var name = $("#name").val(),
-                    email = $("#email").val(),
-                    phone = $("#phone").val(),
-                    wsource = $("#wsource").val(),
-                    desc = $("#desc").val();
+    .btn { display: inline-block; font: 600 .95rem/1 var(--sans); padding: 1rem 1.5rem; border-radius: 2px; text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: background-color .15s, color .15s, border-color .15s; }
+    .btn-primary { background: var(--rose); color: #fff; }
+    .btn-primary:hover { background: var(--rose-dark); }
+    .btn-ghost { border-color: var(--rose); color: var(--rose-dark); }
+    .btn-ghost:hover { background: rgba(132,99,93,.1); }
+    button.btn:disabled { opacity: .6; cursor: wait; }
 
-                $.ajax({
-                    type: "POST",
-                    url: 'https://6632bs8ve0.execute-api.us-east-1.amazonaws.com/TestAPI/contact-us',
-                    contentType: 'application/json',
-                    data: JSON.stringify({
-                        'name': name,
-                        'phone':phone,
-                        'email': email,
-                        'desc': desc,
-                        'wsource': "www.BVEventsGroup.com Contact_EmailCapture"
-                    }),
-                    success: function(res){
-                        $('#form-response').text('Thank You -  Message Sent. We will be in touch shortly');
-                        
-					
-                    },
-                    error: function(){
-                        $('#form-response').text('Error.');
-                    }
-                });
+    .hero { background: var(--blush); color: var(--rose-dark); }
+    .bar { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 0; border-bottom: 1px solid rgba(132,99,93,.35); }
+    .bar img { height: 56px; width: auto; }
+    .bar a.bar-link { font-weight: 500; font-size: .9rem; text-decoration: none; border-bottom: 1px solid rgba(107,79,74,.55); padding-bottom: 2px; }
+    .bar a.bar-link:hover, .bar a.bar-link[aria-current] { border-color: var(--rose-dark); }
+    .bar a.bar-link[aria-current] { font-weight: 600; }
+    .bar-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem 1.5rem; }
+    @media (max-width: 560px) {
+      .bar { flex-wrap: wrap; row-gap: .5rem; padding: 1rem 0 .875rem; }
+      .bar img { height: 48px; }
+      .bar-nav { width: 100%; justify-content: space-between; gap: .5rem 1rem; }
+      .bar a.bar-link { font-size: .82rem; }
+    }
+    .page-head { padding: 3.5rem 0 4rem; }
+    h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.3rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 1.25rem; color: var(--rose); overflow-wrap: break-word; }
+    .lede { font-size: 1.125rem; color: var(--rose-dark); max-width: 56ch; margin: 0; }
 
-            })
+    section { padding: 4rem 0; }
+    section.tinted { background: var(--blush-soft); }
+    h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.7rem, 3vw, 2.2rem); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 1rem; color: var(--rose-dark); }
+    h3 { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; line-height: 1.2; margin: 2rem 0 .5rem; color: var(--rose-dark); }
+    p { margin: 0 0 1rem; }
+    .muted { color: var(--muted); }
 
-        });
-    </script>
-    
-    
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-L9RVED7CXD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    footer { background: var(--rose); color: var(--on-night-muted); padding: 2.5rem 0; font-size: .875rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: flex-start; }
+    footer a { color: var(--on-night); }
+    footer .cols { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); width: 100%; }
+    footer .cols h2 { font: 600 .8rem/1.2 var(--sans); color: var(--on-night); margin: 0 0 .6rem; letter-spacing: .02em; }
+    footer .cols p { margin: 0 0 .25rem; }
+    footer .fine { width: 100%; border-top: 1px solid rgba(255,255,255,.3); padding-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; }
+    @media print { .hero, footer { background: #fff; color: #000; } }
 
-  gtag('config', 'G-L9RVED7CXD');
-</script>
-    <title>Contact BV Events Group | Association Administration and Event Planning</title>
-    <meta name="description" content="Contact BV Events Group, Miami Beach, to talk about association administration or event planning. Call 786-401-4343 or send us a note.">
-    <link rel="canonical" href="https://www.bveventsgroup.com/contact-us.html">
-    <meta property="og:title" content="Contact BV Events Group | Association Administration and Event Planning">
-    <meta property="og:description" content="Contact BV Events Group, Miami Beach, to talk about association administration or event planning. Call 786-401-4343 or send us a note.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.bveventsgroup.com/contact-us.html">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta charset="utf-8">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
-    <!-- Stylesheets-->
-    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Montserrat:400,500,600,700%7CPoppins:400%7CTeko:300,400">
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/fonts.css">
-    <link rel="stylesheet" href="css/style.css">
-    <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
-  </head>
- <body>
-    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
-    <div class="preloader">
-      <div class="preloader-body">
-        <div class="cssload-container">
-          <div class="cssload-speeding-wheel"></div>
-        </div>
-        <p>Loading...</p>
+    .contact-grid { display: grid; gap: 3.5rem; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 5rem; } }
+    form { display: grid; gap: 1.25rem; }
+    .field label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: .4rem; }
+    .field .opt { font-weight: 400; color: var(--muted); }
+    .field input, .field textarea { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 1px solid #b8a6a3; border-radius: 2px; padding: .85rem 1rem; }
+    .field textarea { min-height: 9rem; resize: vertical; }
+    .field input:focus, .field textarea:focus { outline: 3px solid var(--green); outline-offset: 1px; border-color: var(--rose-dark); }
+    .two { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 560px) { .two { grid-template-columns: 1fr 1fr; } }
+    .consent { font-size: .82rem; color: var(--muted); margin: 0; }
+    .consent a { color: var(--rose-dark); }
+    #form-response { min-height: 1.5em; margin: 0; font-weight: 600; color: var(--rose-dark); }
+    #form-response.err { color: #8a2c1f; }
+    .reach { align-self: start; border-left: 10px solid var(--green); padding: .25rem 0 .25rem 1.75rem; display: grid; gap: 1.75rem; align-content: start; }
+    .reach h2 { font-size: 1.15rem; margin: 0 0 .25rem; }
+    .reach p { margin: 0; }
+    .reach a.big { font-family: var(--serif); font-size: 1.6rem; line-height: 1.2; text-decoration: none; border-bottom: 2px solid var(--green); color: var(--ink); overflow-wrap: anywhere; }
+    .reach a.big:hover { border-bottom-color: var(--rose); }
+    .sms { max-width: 760px; }
+    .sms h2 { margin-bottom: 1.25rem; }
+    .sms .join { font-family: var(--serif); font-size: 1.5rem; line-height: 1.3; margin: 0 0 1rem; }
+
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="bar">
+        <a href="https://www.bveventsgroup.com/"><img src="images/belavienosquarelogosmall.png" alt="BV Events Group logo" width="152" height="56"></a>
+        <nav class="bar-nav" aria-label="Site">
+          <a class="bar-link" href="admin.html">Administration</a>
+          <a class="bar-link" href="events.html">Events</a>
+          <a class="bar-link" href="index.html#about">About</a>
+          <a class="bar-link" href="contact-us.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+      <div class="page-head">
+        <h1>Contact BV Events Group</h1>
+        <p class="lede">Tell us about your council, chapter or event and we will get back to you shortly.</p>
       </div>
     </div>
-    <div class="page">
-      <!-- Page Header-->
-      <header class="section page-header">
-        <!-- RD Navbar-->
-        <div class="rd-navbar-wrap">
-          <nav class="rd-navbar rd-navbar-corporate" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static" data-lg-device-layout="rd-navbar-fixed" data-xl-layout="rd-navbar-static" data-xl-device-layout="rd-navbar-static" data-xxl-layout="rd-navbar-static" data-xxl-device-layout="rd-navbar-static" data-lg-stick-up-offset="46px" data-xl-stick-up-offset="46px" data-xxl-stick-up-offset="106px" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
-            <div class="rd-navbar-collapse-toggle rd-navbar-fixed-element-1" data-rd-navbar-toggle=".rd-navbar-collapse"><span></span></div>
-            <div class="rd-navbar-aside-outer">
-              <div class="rd-navbar-aside">
-                <!-- RD Navbar Panel-->
-                <div class="rd-navbar-panel">
-                  <!-- RD Navbar Toggle-->
-                  <button class="rd-navbar-toggle" data-rd-navbar-toggle=".rd-navbar-nav-wrap"><span></span></button>
-                  <!-- RD Navbar Brand-->
-                  <div class="rd-navbar-brand">
-                   <!--Brand--><a class="brand" href="index.html"><img src="images/belavienosquarelogosmall.png" alt="BV Events Group logo" /></a>
-                  </div>
-                </div>
-                <div class="rd-navbar-aside-right rd-navbar-collapse">
-                  <ul class="rd-navbar-corporate-contacts">
-                    
-                    <li>
-                      <div class="unit unit-spacing-xs">
-                        <div class="unit-left"><span style="color:#84635D;" class="icon fa fa-phone"></span></div>
-                        <div class="unit-body"><a style="color:#84635D;" class="link-phone" href="tel:+17864014343">+1 786-401-4343</a></div>
-                      </div>
-                    </li>
-                  </ul><a style="color:#84635D;" class="button button-md button-default-outline-2 button-ujarak" href="/contact-us.html">Get in touch</a>
-                </div>
-              </div>
-            </div>
-            <div class="rd-navbar-main-outer">
-              <div class="rd-navbar-main">
-                <div class="rd-navbar-nav-wrap">
-                  <ul class="list-inline list-inline-md rd-navbar-corporate-list-social">
-                     <li><a style="color:#84635D;" class="icon fa fa-linkedin" href="https://www.linkedin.com/company/bveventsllc/" target="_blank"></a></li>
-                    
-                    <li><a style="color:#84635D;" class="icon fa fa-envelope" href="mailto:info@BVEventsGroup.com"> </a></li>
-                  </ul>
-                  <!-- RD Navbar Nav-->
-                  <ul class="rd-navbar-nav">
-                    <li class="rd-nav-item active"><a class="rd-nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="events.html">Events</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="admin.html">Administration</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="contact-us.html">Contact Us</a>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </nav>
-        </div>
-      </header>
-      <!-- Breadcrumbs -->
-      <section class="breadcrumbs-custom-inset">
-        <div class="breadcrumbs-custom context-dark bg-overlay-60">
-          <div class="container">
-            <h1 style="color:#FFFFFF;letter-spacing:normal;" class="heading-2 breadcrumbs-custom-title">Contact Us</h1>
-            <ul class="breadcrumbs-custom-path">
-              <li><a style="color:#FFFFFF;" href="index.html">Home</a></li>
-              <li style="color:#FFFFFF;" class="active">Contact Us</li>
-            </ul>
-          </div>
-          <div class="box-position" style="background-image: url(images/breadcrumbs-bg.jpg);"></div>
-        </div>
-      </section>
-      <!-- Contact information-->
-      <section class="section section-sm section-first bg-default">
-        <div class="container">
-          <div class="row row-30 justify-content-center">
-            <div class="col-sm-8 col-md-6 col-lg-4">
-              <article class="box-contacts">
-                <div class="box-contacts-body">
-                  <div class="box-contacts-icon fl-bigmug-line-cellphone55"></div>
-                  <div class="box-contacts-decor"></div>
-                  <p style="color:#84635D;" class="box-contacts-link"><a href="tel:+17864014343">+1 786-401-4343</a></p>
-                  
-                </div>
-              </article>
-            </div>
-           
-            <div class="col-sm-8 col-md-6 col-lg-4">
-              <article class="box-contacts">
-                <div class="box-contacts-body">
-                  <div class="box-contacts-icon fl-bigmug-line-chat55"></div>
-                  <div class="box-contacts-decor"></div>
-                  <p style="color:#84635D;" class="box-contacts-link"><a href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a></p>
-                  
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-		
-      <!-- Contact Form-->
-      <section class="section section-sm section-last bg-default text-left">
-        <div class="container">
-          <article class="title-classic">
-            <div class="title-classic-title">
-              <h3 style="color:#84635D;" >Get in touch</h3>
-            </div>
-            <div class="title-classic-text">
-              <p style="color:#84635D;" >If you have any questions, just fill in the contact form, and we will answer you shortly.</p>
-            </div>
-          </article>
-          <form class="rd-form rd-form-variant-2 rd-mailform"  data-form-type="contact" method="GET" action="#" onsubmit="myButton.disabled = true; return true;">
-            <div class="row row-14 gutters-14">
-              <div class="col-md-4">
-                <div class="form-wrap">
-                  <input class="form-input" id="name" type="text" name="name" data-constraints="@Required">
-                  <label class="form-label" for="name">Your Name</label>
-                </div>
-              </div>
-              <div class="col-md-4">
-                <div class="form-wrap">
-                  <input class="form-input" id="email" type="email" name="email" data-constraints="@Email @Required">
-                  <label class="form-label" for="email">E-mail</label>
-                </div>
-              </div>
-              <div class="col-md-4">
-                <div class="form-wrap">
-                  <input class="form-input" id="phone" type="text" name="phone" data-constraints="@Numeric">
-                  <label class="form-label" for="phone">Phone</label>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="form-wrap">
-                  <label class="form-label" for="desc">Message</label>
-                  <textarea class="form-input textarea-lg" id="desc" name="desc" data-constraints="@Required"></textarea>
-                </div>
-              </div>
-              <div style="font-size: 12px; color: #555; margin-top: 10px;">
-  By submitting this form, you consent to receive SMS text messages from BV Events 
-  related to your inquiry or upcoming events. Message frequency may vary. 
-  Message and data rates may apply. Reply <strong>HELP</strong> for help or 
-  <strong>STOP</strong> to cancel at any time. See our 
-  <a href="https://www.bveventsgroup.com/privacy.html" target="_blank">
-    Privacy Policy
-  </a>.
-</div>
+  </header>
 
+  <main id="main">
+    <section>
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Send us a message</h2>
+          <p class="muted">Tell us what you need and we will answer shortly.</p>
+          <form id="contact-form" novalidate>
+            <div class="two">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
             </div>
-            <button  button  id="submit" class="button button-primary button-pipaluk" type="submit"></i>Send Message</button>
+            <div class="field"><label for="phone">Phone <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+            <div class="field"><label for="desc">Message</label><textarea id="desc" name="desc" required></textarea></div>
+            <p class="consent">By submitting this form, you consent to receive SMS text messages from BV Events related to your inquiry or upcoming events. Message frequency may vary. Message and data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to cancel at any time. See our <a href="privacy.html">Privacy Policy</a>.</p>
+            <div><button id="submit" class="btn btn-primary" type="submit">Send message</button></div>
+            <p id="form-response" role="status" aria-live="polite"></p>
           </form>
-          <div id="form-response"></div>
-          SMS Communications:<br>
-<p><span style="text-align: start;color: rgb(0, 0, 0);font-size: medium;">Consumers provide their mobile phone number (optional) when submitting a form on our website. By providing their number and submitting the form, they consent to receive SMS/MMS messages from BV Events LLC related to event scheduling, reminders, and support. Message frequency may vary. Message and data rates may apply. For full details, <a href="https://www.bveventsgroup.com/privacy" target="_blank" rel="noopener noreferrer" > Visit our Privacy Policy 
-            
-        </svg></a><span style="text-align: start;color: rgb(0, 0, 0);font-size: medium;"> (https://www.bveventsgroup.com/privacy). Reply STOP to opt out and HELP for more information.</span></p>
-        <p>&nbsp;</p>
-<p data-start="1538" data-end="1582"><strong data-start="1538" data-end="1580">Stay in the Loop with BV Events Group!</strong></p>
-<p data-start="1589" data-end="1675">Text <strong data-start="1594" data-end="1602">JOIN</strong> to <strong data-start="1606" data-end="1615">+1 786-401-4343</strong> to get updates on our latest events and exclusive offers.</p>
-<p data-start="1682" data-end="2040"><strong data-start="1682" data-end="1696">Need help?</strong> Reply <strong data-start="1703" data-end="1711">HELP</strong>.<br data-start="1712" data-end="1715" /><strong data-start="1716" data-end="1747">To stop receiving messages,</strong> reply <strong data-start="1754" data-end="1762">STOP</strong> at any time.<br data-start="1775" data-end="1778" />Message frequency: Approximately <strong data-start="1812" data-end="1836">4 messages per month</strong>.<br data-start="1837" data-end="1840" />Message and data rates may apply.<br data-start="1874" data-end="1877" />By opting in, you agree to receive recurring promotional messages from BV Events Group. View our <a href="https://www.bveventsgroup.com/privacy.html">Privacy Policy</a>.</p>
-<p data-start="2046" data-end="2085">We look forward to connecting with you!</p>
         </div>
-      </section>
 
-      <!-- Page Footer-->
-      <footer class="section footer-corporate context-dark">
-        <div class="footer-corporate-inset">
-          <div class="container">
-            <div class="row row-40 justify-content-lg-between">
-              <div class="col-sm-6 col-md-12 col-lg-3 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInRight" data-wow-delay="0s">
-                    <h6 style="color:#84635D;" class="text-spacing-100 text-uppercase">Contact us</h6>
-                    <ul class="footer-contacts d-inline-block d-sm-block">
-                      <li>
-                        <div class="unit">
-                          <div class="unit-left"><span class="icon fa fa-phone"></span></div>
-                          <div style="color:#84635D;" class="unit-body"><a style="color:#84635D;" class="link-phone" href="tel:+17864014343">+1 786-401-4343</a></div>
-                        </div>
-                      </li>
-                      <li>
-                        <div class="unit">
-                          <div class="unit-left"><span class="icon fa fa-envelope"></span></div>
-                          <div class="unit-body"><a style="color:#84635D;" class="link-aemail" href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a></div>
-                        </div>
-                      </li>
-                      
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-5 col-lg-3 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInDown" data-wow-delay="0s">
-                    
-                    <!-- Post Minimal 2-->
-                    <article class="post post-minimal-2">
-                     
-                    
-                  </div>
-                </div>
-              </div>
-              <div class="col-sm-11 col-md-7 col-lg-5 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInLeft" data-wow-delay="0s">
-                    <h6 style="color:#84635D;" class="text-spacing-100 text-uppercase">Quick links</h6>
-                    <ul class="row-6 list-0 list-marked list-marked-md list-marked-secondary list-custom-2">
-                      <li style="color:#84635D;"><a href="index.html#about">About us</a></li>
-                      <li style="color:#84635D;"><a href="events.html">Events</a></li>
-                      <li style="color:#84635D;"><a href="admin.html">Administration</a></li>
-                      <li style="color:#84635D;"><a href="contact-us.html">Contact Us</a></li>
-                      
-                    </ul>
-                    <div class="group-md group-middle justify-content-sm-start"><a class="button button-lg button-primary button-ujarak" href="contact-us.html">Get in touch</a></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="reach">
+          <div><h2>Call us</h2><p><a class="big" href="tel:+17864014343">+1 786-401-4343</a></p></div>
+          <div><h2>Email us</h2><p><a class="big" href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a></p></div>
+          <div><h2>Where we are</h2><p>Miami Beach, Florida</p></div>
         </div>
-        <div class="footer-corporate-bottom-panel">
-          <div class="container">
-            <div class="row justfy-content-xl-space-berween row-10 align-items-md-center2">
-              <div class="col-sm-6 col-md-4 text-sm-right text-md-center">
-                <div>
-                  <ul class="list-inline list-inline-sm footer-social-list-2">
-                    
-                    <li><a style="color:#84635D;" class="icon fa fa-envelope" href="mailto:info@BVEventsGroup.com"> </a></li>
-                    <li><a style="color:#84635D;" class="icon fa fa-linkedin" href="https://www.linkedin.com/company/bveventsllc/" target="_blank"></a></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-4 order-sm-first">
-                <!-- Rights-->
-                <p class="rights"><span>&copy;&nbsp;</span><span style="color:#84635D;" class="copyright-year"></span><span>&nbsp;</span><span style="color:#84635D;">BV Events, LLC. All Rights Reserved.</span> </p>
-              </div>
-              <div class="col-sm-6 col-md-4 text-md-right">
-                <p style="color:#84635D;" class="rights"><a href="privacy.html">Privacy Policy</a></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
+      </div>
+    </section>
+
+    <section class="tinted">
+      <div class="wrap">
+      <div class="sms">
+        <h2>Text messages</h2>
+        <p><strong>SMS communications:</strong> Consumers provide their mobile phone number (optional) when submitting a form on our website. By providing their number and submitting the form, they consent to receive SMS/MMS messages from BV Events LLC related to event scheduling, reminders, and support. Message frequency may vary. Message and data rates may apply. For full details, <a href="https://www.bveventsgroup.com/privacy">visit our Privacy Policy</a> (https://www.bveventsgroup.com/privacy). Reply STOP to opt out and HELP for more information.</p>
+        <h3>Stay in the loop with BV Events Group</h3>
+        <p class="join">Text <strong>JOIN</strong> to <strong>+1 786-401-4343</strong> to get updates on our latest events and exclusive offers.</p>
+        <p><strong>Need help?</strong> Reply <strong>HELP</strong>.<br>
+        <strong>To stop receiving messages,</strong> reply <strong>STOP</strong> at any time.<br>
+        Message frequency: approximately <strong>4 messages per month</strong>.<br>
+        Message and data rates may apply.<br>
+        By opting in, you agree to receive recurring promotional messages from BV Events Group. View our <a href="https://www.bveventsgroup.com/privacy.html">Privacy Policy</a>.</p>
+        <p>We look forward to connecting with you!</p>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><h2>Contact</h2><p><a href="tel:+17864014343">+1 786-401-4343</a></p><p><a href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a></p><p>Miami Beach, Florida</p></div>
+        <div><h2>Pages</h2><p><a href="admin.html">Administration</a></p><p><a href="events.html">Events</a></p><p><a href="index.html#about">About us</a></p><p><a href="contact-us.html">Contact</a></p></div>
+        <div><h2>Follow</h2><p><a href="https://www.linkedin.com/company/bveventsllc/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+      </div>
+      <div class="fine">
+        <span>&copy; 2027 BV Events, LLC. All rights reserved.</span>
+        <span><a href="https://www.bveventsgroup.com/">bveventsgroup.com</a> &nbsp; <a href="privacy.html">Privacy policy</a></span>
+      </div>
     </div>
-    <!-- Global Mailform Output-->
-    <div class="snackbars" id="form-output-global"></div>
-    <!-- Javascript-->
-    <script src="js/core.min.js"></script>
-    <script src="js/script.js"></script>
-  </body>
+  </footer>
+  <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var out = document.getElementById('form-response');
+      var btn = document.getElementById('submit');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        out.className = ''; out.textContent = '';
+        if (!form.reportValidity()) { return; }
+        btn.disabled = true; btn.textContent = 'Sending';
+        fetch('https://6632bs8ve0.execute-api.us-east-1.amazonaws.com/TestAPI/contact-us', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: form.name.value,
+            phone: form.phone.value,
+            email: form.email.value,
+            desc: form.desc.value,
+            wsource: 'www.BVEventsGroup.com Contact_EmailCapture'
+          })
+        }).then(function (r) {
+          if (!r.ok) { throw new Error('bad status'); }
+          out.textContent = 'Thank you. Message sent. We will be in touch shortly.';
+          form.reset();
+          if (window.gtag) { gtag('event', 'generate_lead', { form: 'contact' }); }
+        }).catch(function () {
+          out.className = 'err';
+          out.textContent = 'Sorry, that did not send. Please call 786-401-4343 or email info@BVEventsGroup.com.';
+        }).then(function () {
+          btn.disabled = false; btn.textContent = 'Send message';
+        });
+      });
+    })();
+  </script>
+</body>
 </html>
