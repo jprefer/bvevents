@@ -95,6 +95,8 @@
     .bar img { height: 56px; width: auto; }
     .bar a.bar-link { font-weight: 500; font-size: .9rem; text-decoration: none; border-bottom: 1px solid rgba(107,79,74,.55); padding-bottom: 2px; }
     .bar a.bar-link:hover { border-color: var(--rose-dark); }
+    .bar-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem 1.5rem; }
+    @media (max-width: 560px) { .bar-nav a:not(.bar-quote) { display: none; } }
 
     .hero-body {
       padding: 5rem 0 5.5rem;
@@ -296,7 +298,12 @@
     <div class="wrap">
       <div class="bar">
         <a href="https://www.bveventsgroup.com/"><img src="/images/belavienosquarelogosmall.png" alt="BV Events"></a>
-        <a class="bar-link" href="#contact">Request a quote</a>
+        <nav class="bar-nav" aria-label="Site">
+          <a class="bar-link" href="index.html">Home</a>
+          <a class="bar-link" href="events.html">Events</a>
+          <a class="bar-link" href="contact-us.html">Contact</a>
+          <a class="bar-link bar-quote" href="#contact">Request a quote</a>
+        </nav>
       </div>
 
       <div class="hero-body">
