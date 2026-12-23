@@ -224,6 +224,11 @@
     .way li { margin: .3rem 0; }
 
     /* People and clients */
+    .team-head { display: grid; gap: 1.75rem; grid-template-columns: minmax(0, 1fr); margin: 0 0 2.5rem; align-items: center; }
+    .team-head h2 { margin-top: 0; }
+    .team-head .intro { margin-bottom: 0; }
+    .team-photo { width: 100%; max-width: 320px; border-radius: 2px; }
+    @media (min-width: 820px) { .team-head { grid-template-columns: 360px minmax(0, 1fr); gap: 3rem; } .team-photo { max-width: 360px; } }
     .people { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); margin: 0 0 3.5rem; padding: 0; list-style: none; }
     @media (min-width: 820px) { .people { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; } }
     .people strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.4rem; line-height: 1.2; margin-bottom: .25rem; }
@@ -455,8 +460,13 @@
 
     <section class="tinted" id="about">
       <div class="wrap">
-        <h2>A managing partner runs every account and every event</h2>
-        <p class="intro">Besides our qualified staff, one of us is always in charge, so you always know who to call.</p>
+        <div class="team-head">
+          <img class="team-photo" src="images/team-photo.jpg" alt="Susie Belanger, John Prefer and Laurence Roussange, the managing partners of BV Events" width="720" height="540" loading="lazy">
+          <div>
+            <h2>A managing partner runs every account and every event</h2>
+            <p class="intro">Besides our qualified staff, one of us is always in charge, so you always know who to call.</p>
+          </div>
+        </div>
         <ul class="people">
           <li><strong>Susie Belanger</strong><span class="role">Managing Partner</span><span>Event and association management for international law firms and non-profits, with more than 15 years of experience. Runs events and chapter administration for professional associations and councils.</span></li>
           <li><strong>John Prefer</strong><span class="role">Managing Partner</span><span>Handles operations, finance, contracts and technology. A former Chief Operating Officer with more than 20 years of experience building companies from the ground up.</span></li>
