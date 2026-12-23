@@ -308,6 +308,19 @@
       .hero, footer { background: #fff; color: #000; }
       .btn { border: 1px solid #000; color: #000; background: #fff; }
     }
+
+    .faq { max-width: 760px; margin: 2rem 0 0; }
+    .faq details { border-top: 1px solid var(--rule); }
+    .faq details:last-child { border-bottom: 1px solid var(--rule); }
+    .faq summary {
+      cursor: pointer; list-style: none; padding: 1.1rem 2.5rem 1.1rem 0; position: relative;
+      font-family: var(--serif); font-weight: 500; font-size: 1.25rem; line-height: 1.3;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: .25rem; top: 1rem; font-size: 1.5rem; line-height: 1; color: var(--rose); }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq summary:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+    .faq p { margin: 0 0 1.25rem; color: var(--muted); max-width: 60ch; }
   </style>
 </head>
 <body>
@@ -425,6 +438,21 @@
         <div class="pair">
           <img src="/images/gallery-image-12-420x308-01a.jpg" alt="A family standing together on a beach at sunset" width="420" height="302" loading="lazy">
           <img src="/images/gallery-image-12-420x308-01b.jpg" alt="A small boat on turquoise water" width="420" height="300" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="tinted" id="faq">
+      <div class="wrap">
+        <h2>Questions about our events</h2>
+        <div class="faq">
+          <details><summary>What size of event do you handle?</summary><p>Everything from a board dinner to a conference of more than 1,000 attendees. We have planned and run thousands of events over more than 20 years.</p></details>
+          <details><summary>Can you plan the whole event, or only part of it?</summary><p>Either. Take the whole event from the first call to the final report, or only the pieces you need, such as venue search, registration, sponsors or on-site staffing.</p></details>
+          <details><summary>Do you run virtual and hybrid events?</summary><p>Yes. We run virtual and hybrid events as well as in-person ones.</p></details>
+          <details><summary>Who is in charge of our event?</summary><p>A managing partner runs your event and is the one person you call, besides our qualified staff.</p></details>
+          <details><summary>Can you arrange continuing education credit for an event?</summary><p>Yes. We prepare the continuing education credit applications before the event and send the certificates afterward. Approval stays with each certifying body.</p></details>
+          <details><summary>Do you plan family retreats?</summary><p>Yes. We plan curated retreats for high-net-worth families, with in-house travel advisor services, children's activities, tailored experiences and business meeting coordination. There is a retreat flyer to download on this page.</p></details>
+          <details><summary>How soon will you reply to a quote request?</summary><p>We reply within one business day with a few questions, not a sales script. Tell us the event, the date and roughly how many people.</p></details>
         </div>
       </div>
     </section>

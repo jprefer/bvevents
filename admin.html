@@ -298,6 +298,19 @@
       .hero, footer { background: #fff; color: #000; }
       .btn { border: 1px solid #000; color: #000; background: #fff; }
     }
+
+    .faq { max-width: 760px; margin: 2rem 0 0; }
+    .faq details { border-top: 1px solid var(--rule); }
+    .faq details:last-child { border-bottom: 1px solid var(--rule); }
+    .faq summary {
+      cursor: pointer; list-style: none; padding: 1.1rem 2.5rem 1.1rem 0; position: relative;
+      font-family: var(--serif); font-weight: 500; font-size: 1.25rem; line-height: 1.3;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: .25rem; top: 1rem; font-size: 1.5rem; line-height: 1; color: var(--rose); }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq summary:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+    .faq p { margin: 0 0 1.25rem; color: var(--muted); max-width: 60ch; }
   </style>
 </head>
 <body>
@@ -456,6 +469,21 @@
           <dt>Events and programs for</dt>
           <dd>Major professional organizations and international firms. Thousands of events, from board dinners to conferences of more than 1,000 people.</dd>
         </dl>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2>Questions organizations ask us</h2>
+        <div class="faq">
+          <details><summary>Can you take over only part of our administration?</summary><p>Yes. You can hand us everything, or keep your administrator and give us the pieces you choose, such as bookkeeping, sponsor invoicing and payment tracking, website and member platform updates, renewals and continuing education credit.</p></details>
+          <details><summary>Do we have to change our membership platform?</summary><p>No. We work in YourMembership every day and are comfortable in other membership platforms. We keep member records, dues, event registration and the members area current in the system you already use.</p></details>
+          <details><summary>How does a handover work?</summary><p>Four steps: a kickoff call, an inventory of every login, website, domain, bank account and archive, a transfer in stages so there is never a day when nothing works, and then we run your calendar and report to your officers.</p></details>
+          <details><summary>Can you handle continuing education credit?</summary><p>Yes. We prepare the applications to the certifying bodies, for example for CLE, CPE, CFP and insurance CE, run sign-in at the event, track attendance and email the certificates. Approval stays with each certifying body.</p></details>
+          <details><summary>Which accounting program do you use?</summary><p>We keep the books in QuickBooks or your accounting program of choice, and we prepare bills for your treasurer to approve.</p></details>
+          <details><summary>Who will we work with?</summary><p>A managing partner runs your account, so you always know who to call. Members and officers get one point of contact, with replies to member questions within one business day.</p></details>
+          <details><summary>Can you give us references?</summary><p>Yes. References are available upon request.</p></details>
+        </div>
       </div>
     </section>
 
