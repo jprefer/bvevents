@@ -1,8 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /*copy
-Disallow: /index_oldsite.html
-Disallow: /event-photos_old.html
 Disallow: /contactcard.html
 
 Sitemap: https://www.bveventsgroup.com/sitemap.xml
