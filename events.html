@@ -1,362 +1,450 @@
 <!DOCTYPE html>
-<html class="wide wow-animation" lang="en">
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L9RVED7CXD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L9RVED7CXD');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event planning for associations and firms | BV Events Group</title>
+  <meta name="description" content="BV Events plans and runs conferences, summits, galas and board events for professional associations and international firms, from board dinners to conferences of more than 1,000 people.">
+  <link rel="canonical" href="https://www.bveventsgroup.com/events.html">
+  <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Event planning for associations and firms | BV Events Group">
+  <meta property="og:description" content="From a board dinner to a conference of more than 1,000 people. A managing partner is in charge of every event.">
+  <meta property="og:url" content="https://www.bveventsgroup.com/events.html">
+  <meta property="og:image" content="https://www.bveventsgroup.com/images/gallery-image-12-420x308-01c.jpg">
 
-  <head>
-   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3RM61HD7MZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 
-  gtag('config', 'G-L9RVED7CXD');
-</script>
-    <title>Events - BV Events Event Info</title>
-    <meta name="format-detection" content="telephone=no">
-    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta charset="utf-8">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
-    <!-- Stylesheets-->
-    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Montserrat:400,500,600,700%7CPoppins:400%7CTeko:300,400">
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/fonts.css">
-    <link rel="stylesheet" href="css/style.css">
-    <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
-  </head>
-  <body>
-    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
-    <div class="preloader">
-      <div class="preloader-body">
-        <div class="cssload-container">
-          <div class="cssload-speeding-wheel"></div>
+  <style>
+    :root {
+      --ink: #231b1a;
+      --night: #84635d;
+      --night-2: #6b4f4a;
+      --rose: #84635d;
+      --rose-dark: #6b4f4a;
+      --blush: #f1e7e7;
+      --blush-soft: #f8f2f2;
+      --green: #50ba87;
+      --rule: #e2d5d3;
+      --muted: #5f5250;
+      --on-night: #ffffff;
+      --on-night-muted: #f8eeee;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --wrap: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background: #fff;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
+
+    :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+    .skip {
+      position: absolute; left: -999px; top: 0; background: #fff; color: var(--ink);
+      padding: .75rem 1rem; z-index: 10;
+    }
+    .skip:focus { left: 0; }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      font: 600 .95rem/1 var(--sans);
+      padding: 1rem 1.5rem;
+      border-radius: 2px;
+      text-decoration: none;
+      border: 2px solid transparent;
+      transition: background-color .15s, color .15s, border-color .15s;
+    }
+    .btn-primary { background: var(--rose); color: #fff; }
+    .btn-primary:hover { background: var(--rose-dark); }
+    .btn-ghost { border-color: var(--rose); color: var(--rose-dark); }
+    .btn-ghost:hover { background: rgba(132,99,93,.1); }
+    .on-light .btn-primary { background: var(--rose); color: #fff; }
+    .on-light .btn-primary:hover { background: var(--rose-dark); }
+    .on-light .btn-ghost { border-color: var(--rose); color: var(--rose-dark); }
+    .on-light .btn-ghost:hover { background: rgba(132,99,93,.08); }
+
+    /* Header and hero */
+    .hero { background: var(--blush); color: var(--rose-dark); }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid rgba(132,99,93,.35);
+    }
+    .bar img { height: 56px; width: auto; }
+    .bar a.bar-link { font-weight: 500; font-size: .9rem; text-decoration: none; border-bottom: 1px solid rgba(107,79,74,.55); padding-bottom: 2px; }
+    .bar a.bar-link:hover { border-color: var(--rose-dark); }
+    .bar-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem 1.5rem; }
+    @media (max-width: 560px) { .bar-nav a:not(.bar-quote) { display: none; } }
+
+    .hero-body {
+      padding: 5rem 0 5.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 4.5rem;
+      align-items: center;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2.6rem, 5.6vw, 5.1rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.75rem;
+      color: var(--rose);
+    }
+    .lede { font-size: 1.125rem; color: var(--rose-dark); max-width: 54ch; margin: 0 0 2.25rem; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: .875rem; }
+
+    /* Board relay: boards change, the spine does not */
+    .relay { position: relative; padding-left: 2.25rem; }
+    .relay::before {
+      content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px;
+      background: var(--green); border-radius: 1px;
+    }
+    .plates { display: grid; gap: .75rem; list-style: none; margin: 0; padding: 0; }
+    .plates li {
+      padding: 1.1rem 1.25rem;
+      border: 1px solid rgba(132,99,93,.5);
+      border-radius: 2px;
+      line-height: 1.4;
+    }
+    .plates li:nth-child(odd) { background: rgba(255,255,255,.35); }
+    .plates li:nth-child(even) { background: rgba(132,99,93,.1); margin-left: 1.5rem; }
+    .plates strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.6rem; line-height: 1.1; margin-bottom: .2rem; color: var(--rose); }
+    .plates span { color: var(--rose-dark); font-size: .95rem; }
+    .relay-note { margin: 1.5rem 0 0; font-weight: 500; font-size: .95rem; color: var(--rose-dark); }
+    .relay-note b { color: var(--rose-dark); font-weight: 700; border-bottom: 3px solid var(--green); padding-bottom: 1px; }
+
+    /* Generic sections */
+    section { padding: 6rem 0; }
+    section + section { border-top: 1px solid var(--rule); }
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      margin: 0 0 1rem;
+      max-width: 30ch;
+    }
+    .intro { color: var(--muted); max-width: 60ch; margin: 0 0 3rem; font-size: 1.05rem; }
+
+    /* Ledger: what we run */
+    .ledger { margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+    .row { display: grid; grid-template-columns: 1fr; gap: .5rem; padding: 1.75rem 0; border-bottom: 1px solid var(--rule); }
+    .row dt { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; line-height: 1.2; }
+    .row dd { margin: 0; color: var(--ink); max-width: 62ch; }
+    .row dd small { display: block; color: var(--muted); margin-top: .5rem; font-size: .875rem; line-height: 1.5; }
+    @media (min-width: 820px) {
+      .row { grid-template-columns: 300px 1fr; gap: 3rem; }
+    }
+
+    /* Handover steps: a true sequence */
+    .tinted { background: var(--blush-soft); }
+    .steps { list-style: none; counter-reset: step; margin: 0 0 3rem; padding: 0; max-width: 760px; }
+    .steps li {
+      counter-increment: step;
+      position: relative;
+      padding: 0 0 2rem 4rem;
+      border-left: 0;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute; left: 0; top: -.1rem;
+      width: 2.5rem; height: 2.5rem;
+      display: grid; place-items: center;
+      font-family: var(--serif); font-size: 1.25rem; font-weight: 500;
+      color: #fff; background: var(--rose); border-radius: 50%;
+    }
+    .steps li::after {
+      content: ""; position: absolute; left: 1.25rem; top: 2.6rem; bottom: .25rem;
+      width: 1px; background: var(--rule);
+    }
+    .steps li:last-child { padding-bottom: 0; }
+    .steps li:last-child::after { display: none; }
+    .steps h3 { font-family: var(--serif); font-weight: 500; font-size: 1.4rem; margin: 0 0 .25rem; line-height: 1.25; }
+    .steps p { margin: 0; color: var(--muted); max-width: 56ch; }
+    @media (min-width: 900px) {
+      .steps { max-width: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+      .steps li { padding: 3.75rem 0 0; }
+      .steps li::before { top: 0; width: 2.75rem; height: 2.75rem; font-size: 1.35rem; }
+      .steps li::after { left: 3.1rem; right: -2rem; top: 1.37rem; bottom: auto; width: auto; height: 1px; }
+      .steps li:last-child { padding-bottom: 0; }
+      .steps p { max-width: 28ch; }
+    }
+    .proof {
+      margin: 0; padding: 1.75rem 2rem; max-width: 880px;
+      background: #fff; border-left: 6px solid var(--green);
+    }
+    .proof p { margin: 0; }
+    .proof p + p { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+
+    /* Two ways to work */
+    .ways { display: grid; gap: 2.5rem; grid-template-columns: 1fr; }
+    @media (min-width: 820px) {
+      .ways { grid-template-columns: 1fr 1fr; gap: 0; }
+      .way:first-child { padding-right: 3.5rem; border-right: 1px solid var(--rule); }
+      .way:last-child { padding-left: 3.5rem; }
+    }
+    .way h3 { font-family: var(--serif); font-weight: 500; font-size: 1.7rem; line-height: 1.15; margin: 0 0 .75rem; }
+    .way p { margin: 0 0 1rem; max-width: 46ch; }
+    .way ul { margin: 0; padding-left: 1.15rem; color: var(--muted); }
+    .way li { margin: .3rem 0; }
+
+    /* People and clients */
+    .people { display: grid; gap: 2rem; grid-template-columns: 1fr; margin: 0 0 3.5rem; padding: 0; list-style: none; }
+    @media (min-width: 820px) { .people { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; } }
+    .people strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.4rem; line-height: 1.2; margin-bottom: .25rem; }
+    .people span { color: var(--muted); font-size: .95rem; display: block; }
+    .people .role { color: var(--ink); font-weight: 600; margin-bottom: .4rem; }
+    .served { margin: 0; padding: 1.75rem 0 0; border-top: 2px solid var(--ink); }
+    .served dt { font-weight: 600; margin: 0 0 .25rem; }
+    .served dd { margin: 0 0 1.25rem; color: var(--muted); max-width: 70ch; }
+    .served dd:last-child { margin-bottom: 0; }
+
+    /* Closing call to action */
+    .close { background: var(--blush); }
+    .close .wrap { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+    @media (min-width: 900px) { .close .wrap { grid-template-columns: 1.2fr 1fr; gap: 5rem; } }
+    .close h2 { max-width: 18ch; }
+    .close p { max-width: 54ch; margin: 0 0 2rem; }
+    .close .hero-cta { margin-bottom: 1.5rem; }
+    .close .fine { font-size: .9rem; color: var(--muted); margin: 0; }
+    .close .fine a { font-weight: 600; }
+    .talk { border-left: 6px solid var(--green); padding: .25rem 0 .25rem 2rem; }
+    .talk p { margin: 0 0 .5rem; color: var(--muted); }
+    .talk a {
+      font-family: var(--serif); font-weight: 500; text-decoration: none;
+      font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.05; letter-spacing: -0.01em;
+      border-bottom: 2px solid transparent; color: var(--ink);
+    }
+    .talk a:hover { border-bottom-color: var(--rose); }
+
+    footer { background: var(--night); color: var(--on-night-muted); padding: 2.5rem 0; font-size: .875rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; }
+    footer a { color: var(--on-night); }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+
+    .stickybar { display: none; }
+    @media (max-width: 900px) {
+      .hero-body { grid-template-columns: 1fr; gap: 3rem; padding: 3.25rem 0 3rem; }
+    }
+    @media (max-width: 760px) {
+      section { padding: 4rem 0; }
+      .steps li { padding-left: 3.5rem; }
+      body { padding-bottom: 4.75rem; }
+      .stickybar {
+        display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
+        padding: .75rem 1rem; background: var(--night);
+        border-top: 1px solid rgba(255,255,255,.3);
+      }
+      .stickybar .btn { display: block; width: 100%; text-align: center; }
+      .stickybar .btn-primary { background: var(--blush); color: var(--rose-dark); }
+    }
+    @media (max-width: 420px) {
+      .btn { width: 100%; text-align: center; }
+    }
+
+    /* Events page */
+    .hero-photo { position: relative; padding-left: 2.25rem; }
+    .hero-photo::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--green); border-radius: 1px; }
+    .hero-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; }
+    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+    .facts strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.9rem; line-height: 1.05; color: var(--rose); }
+    .facts span { display: block; font-size: .85rem; color: var(--rose-dark); line-height: 1.35; margin-top: .25rem; }
+    .phases { list-style: none; counter-reset: phase; margin: 0 0 3rem; padding: 0; display: grid; gap: 2.5rem; grid-template-columns: 1fr; }
+    @media (min-width: 900px) { .phases { grid-template-columns: repeat(3, 1fr); gap: 3rem; } }
+    .phases > li { counter-increment: phase; border-top: 2px solid var(--ink); padding-top: 1.25rem; }
+    .phases h3 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; line-height: 1.15; margin: 0 0 .75rem; }
+    .phases h3::before { content: counter(phase) ". "; color: var(--rose); }
+    .phases ul { margin: 0; padding-left: 1.15rem; }
+    .phases li li { margin: .45rem 0; }
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 0; padding: 0; list-style: none; }
+    @media (min-width: 700px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+    .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; }
+    .retreat { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+    @media (min-width: 900px) { .retreat { grid-template-columns: 1.1fr 1fr; gap: 5rem; } }
+    .retreat p { max-width: 58ch; margin: 0 0 1rem; }
+    .retreat ul { margin: 0 0 1.75rem; padding-left: 1.15rem; max-width: 58ch; }
+    .retreat li { margin: .4rem 0; }
+    .pair { display: grid; gap: .75rem; }
+    .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; }
+    .pair img:last-child { width: 82%; margin-left: auto; }
+    @media print {
+      .hero, footer { background: #fff; color: #000; }
+      .btn { border: 1px solid #000; color: #000; background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="bar">
+        <a href="/index.html"><img src="/images/belavienosquarelogosmall.png" alt="BV Events"></a>
+        <nav class="bar-nav" aria-label="Site">
+          <a class="bar-link" href="index.html">Home</a>
+          <a class="bar-link" href="admin.html">Administration</a>
+          <a class="bar-link" href="contact-us.html">Contact</a>
+          <a class="bar-link bar-quote" href="#contact">Request a quote</a>
+        </nav>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-copy">
+          <h1>From a board dinner to a conference of 1,000.</h1>
+          <p class="lede">BV Events plans and runs conferences, summits, galas and board events for professional associations and international firms. A managing partner is in charge of every event, from the first call to the final reconciliation.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Request a quote</a>
+            <a class="btn btn-ghost" href="tel:+17864014343">Call 786-401-4343</a>
+          </div>
         </div>
-        <p>Loading...</p>
+        <div>
+          <div class="hero-photo">
+            <img src="/images/gallery-image-12-420x308-01c.jpg" alt="Conference room with round tables and projection screens set for a meeting" width="420" height="308">
+          </div>
+          <ul class="facts">
+            <li><strong>Thousands</strong><span>of events planned and run</span></li>
+            <li><strong>1,000+</strong><span>attendees at our largest</span></li>
+            <li><strong>20+</strong><span>years of experience</span></li>
+          </ul>
+        </div>
       </div>
     </div>
-    <div class="page">
-     <!-- Page Header-->
-      <header class="section page-header">
-        <!-- RD Navbar-->
-        <div class="rd-navbar-wrap">
-          <nav class="rd-navbar rd-navbar-corporate" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-static" data-lg-device-layout="rd-navbar-fixed" data-xl-layout="rd-navbar-static" data-xl-device-layout="rd-navbar-static" data-xxl-layout="rd-navbar-static" data-xxl-device-layout="rd-navbar-static" data-lg-stick-up-offset="46px" data-xl-stick-up-offset="46px" data-xxl-stick-up-offset="106px" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
-            <div class="rd-navbar-collapse-toggle rd-navbar-fixed-element-1" data-rd-navbar-toggle=".rd-navbar-collapse"><span></span></div>
-            <div class="rd-navbar-aside-outer">
-              <div class="rd-navbar-aside">
-                <!-- RD Navbar Panel-->
-                <div class="rd-navbar-panel">
-                  <!-- RD Navbar Toggle-->
-                  <button class="rd-navbar-toggle" data-rd-navbar-toggle=".rd-navbar-nav-wrap"><span></span></button>
-                  <!-- RD Navbar Brand-->
-                  <div class="rd-navbar-brand">
-                   <!--Brand--><a class="brand" href="index.html"><img src="images/belavienosquarelogosmall.png" alt="" /></a>
-                  </div>
-                </div>
-                <div class="rd-navbar-aside-right rd-navbar-collapse">
-                  <ul class="rd-navbar-corporate-contacts">
-                    
-                    <li>
-                      <div class="unit unit-spacing-xs">
-                        <div class="unit-left"><span style="color:#84635D;" class="icon fa fa-phone"></span></div>
-                        <div class="unit-body"><a style="color:#84635D;" class="link-phone" href="tel:+17864014343">+1 786-401-4343</a></div>
-                      </div>
-                    </li>
-                  </ul><a style="color:#84635D;" class="button button-md button-default-outline-2 button-ujarak" href="/contact-us.html">Get in touch</a>
-                </div>
-              </div>
-            </div>
-            <div class="rd-navbar-main-outer">
-              <div class="rd-navbar-main">
-                <div class="rd-navbar-nav-wrap">
-                  <ul class="list-inline list-inline-md rd-navbar-corporate-list-social">
-                     <li><a style="color:#84635D;" class="icon fa fa-linkedin" href="https://www.linkedin.com/company/bveventsllc/" target="_blank"></a></li>
-                    
-                    <li><a style="color:#84635D;" class="icon fa fa-envelope" href="mailto:info@BVEventsGroup.com"> </a></li>
-                  </ul>
-                  <!-- RD Navbar Nav-->
-                  <ul class="rd-navbar-nav">
-                    <li class="rd-nav-item active"><a class="rd-nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="events.html">Events</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="admin.html">Administration</a>
-                    </li>
-                    <li class="rd-nav-item"><a class="rd-nav-link" href="contact-us.html">Contact Us</a>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </nav>
-        </div>
-      </header>
-      <!-- Breadcrumbs -->
-      <section class="breadcrumbs-custom-inset">
-        <div class="breadcrumbs-custom context-dark bg-overlay-60">
-          <div class="container">
-            <h2 style="color:#FFFFFF; "class="breadcrumbs-custom-title">Events</h2>
-            <ul class="breadcrumbs-custom-path">
-              <li style="color:#FFFFFF;><a href="index.html">Home</a></li>
-              <li style="color:#FFFFFF;class="active">Events</li>
+  </header>
+
+  <main id="main">
+    <section>
+      <div class="wrap">
+        <h2>What we handle, from first call to final report</h2>
+        <p class="intro">Take the whole event or only the pieces you need. Every event follows the same three phases.</p>
+        <ol class="phases">
+          <li>
+            <h3>Before the event</h3>
+            <ul>
+              <li>Venue search, contract negotiation and budget</li>
+              <li>AV, catering, accommodations and entertainment</li>
+              <li>Speakers, schedules and presentation materials</li>
+              <li>Online registration, ticketing and promo codes</li>
+              <li>Sponsor recruitment and management</li>
+              <li>Continuing education credit applications</li>
             </ul>
-          </div>
-          <div class="box-position" style="background-image: url(images/breadcrumbs-bg.jpg);"></div>
+          </li>
+          <li>
+            <h3>On site</h3>
+            <ul>
+              <li>Venue setup, signage and registration desks</li>
+              <li>Check-in, catering, AV and rooms</li>
+              <li>Attendee support, surveys and feedback</li>
+              <li>Sponsor and exhibitor coordination</li>
+              <li>Receptions and networking sessions</li>
+            </ul>
+          </li>
+          <li>
+            <h3>After the event</h3>
+            <ul>
+              <li>Thank-you notes and shared presentations</li>
+              <li>Continuing education certificates sent out</li>
+              <li>Expense reconciliation and financial report</li>
+              <li>Feedback review and lessons learned</li>
+            </ul>
+          </li>
+        </ol>
+        <div class="proof">
+          <p>We run virtual and hybrid events too.</p>
+          <p>Besides our qualified staff, a managing partner runs your event and is the one person you call.</p>
         </div>
-      </section>
-      <!-- Events -->
-       <div class="container">
-       <h2 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> Crafting Unforgettable Events</h2>
-        <h3 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> From Streamlined Planning to Lasting Impact: The Complete Conference Package</h3>
-       </div>
-            <!-- Destinations-->
-      <section  id="borabora" class="section section-sm section-first bg-default text-md-left">
-        <div class="container">
-          <div class="row row-50 justify-content-center align-items-xl-center">
-            <div  class="col-md-10 col-lg-5 col-xl-6"><img src="images/gallery-image-12-420x308-01c.jpg" alt="" width="420" height="308"/>
-            </div>
-          
-                           <div  class="col-md-10 col-lg-5 col-xl-6"><img src="images/gallery-image-12-420x308-01d.jpg" alt="" width="420" height="308"/>
-                  </div>
-            </div>
-          </div>
-           <div class="container">
-       <h3 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> Pre-Conference Preparation</h3>
-						<p style="color:#84635D;" class="icon solid  fa-map"> Planning and Logistics: Define the conference objectives, themes, and agenda. Choose a venue – negotiate a favorable contract ensuring best pricing and perks, choose the AV company that best suits your needs and budget – whether in-house or outsourced, set dates, and determine the budget. Arrange for accommodations, catering, entertainment and technical requirements.</p>
+      </div>
+    </section>
 
-<br><p style="color:#84635D;" class="icon solid  fa-users">
-Speakers and Content: Coordinate speaker schedules and communications. Collect presentation materials in advance.</p>
+    <section class="tinted">
+      <div class="wrap">
+        <h2>Recent events</h2>
+        <p class="intro">Conferences, receptions, luncheons and galas we have planned and run.</p>
+        <ul class="gallery">
+          <li><img src="/images/gallery-image-4-270x195.jpeg" alt="Guests seated at a luncheon" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-5-270x195.jpeg" alt="Conference ballroom set theater style with a stage" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-6-270x195.jpeg" alt="Evening reception under string lights" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-7-270x195.jpeg" alt="Guests at an outdoor welcome reception" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-10-270x195.jpeg" alt="Three guests at registration wearing name badges" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-11-270x195.jpeg" alt="Round tables set on a lawn by the water" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-13-270x195.jpeg" alt="Ballroom with purple lighting set classroom style" width="420" height="300" loading="lazy"></li>
+          <li><img src="/images/gallery-image-14-270x195.jpeg" alt="Meeting room set with long dinner tables" width="420" height="300" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
 
-<br><p style="color:#84635D;" class="icon solid  fa-tag">
-Sponsorships: Assist in securing sponsorships and provide sponsor management</p>
-
-<br><p style="color:#84635D;" class="icon solid  fa-plane">
-Registration and Sales: Set up an online registration system and manage ticket sales. Set up promo codes, e.g. speakers, sponsors, Board of Directors, if needed. </p>
-
-<br><p style="color:#84635D;" class="icon solid fa-tag">
-Networking Opportunities: Plan networking sessions, receptions, exhibitor booths, and social events to encourage interaction among attendees, sponsors, and speakers.</p>
-<p style="color:#84635D;" class="icon solid  fa-map"> Apply for and manage Continuing Education Credit for attendees and speakers</p>
-<br><br><br>
-
-<h3 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> On-site Management</h3>
-						<p style="color:#84635D;" class="icon solid  fa-map"> Oversee the setup of the venue, registration desks, signage, decor, and technical equipment. Ensure everything runs smoothly and troubleshoot any issues that arise.</p>
-
-
-<br><p style="color:#84635D;" class="icon solid  fa-users">
-Backend Coordination:  Oversee check-ins, catering, audio visual, and rooms.</p>
-
-<br><p style="color:#84635D;" class="icon solid  fa-plane">
-Attendee Experience:  Provide support to attendees, answer questions, and address concerns. Collect feedback through surveys or comment cards. </p>
-
-<br><p style="color:#84635D;" class="icon solid fa-tag">
-Vendor and Sponsor Management:  Coordinate with sponsors and exhibitors, ensuring they have what they need and that their contributions align with the conference's goals.</p>
-
-<p style="color:#84635D;" class="icon solid  fa-map"> Proven Virtual Event Success: We've delivered numerous impactful virtual events. Let us show you how we can make yours a hit.</p>
-<br><br><br>
-<h3 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> Post-Conference</h3>
-						<p style="color:#84635D;" class="icon solid  fa-map"> Follow-Up : Send thank-you notes to speakers, sponsors, and attendees. Share presentations or resources from the conference. Gather and analyze feedback to improve future events.</p>
-
-<br><p style="color:#84635D;" class="icon solid  fa-users">
-Financial Review: Reconcile expenses, review budget adherence, and generate financial reports to assess the conference's success and areas for improvement.</p>
-
-<br><p style="color:#84635D;" class="icon solid  fa-plane">
-Documentation and Evaluation: Document key insights, successes, challenges, and lessons learned. Conduct a comprehensive evaluation to gauge attendee satisfaction and identify areas for enhancement.</p>
-<br><p style="color:#84635D;" class="icon solid fa-tag">
-Vendor and Sponsor Management:  Coordinate with sponsors and exhibitors, ensuring they have what they need and that their contributions align with the conference's goals.</p>
-<p style="color:#84635D;" class="icon solid  fa-map"> Distribute Certificates and follow-up for Continuing Education Credit for attendees and speakers</p>
-<br>
-       </div>
-      </section>
-      <h3 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;">Curated Family Retreats for High-Net-Worth Families</h3>
-            <section  id="borabora" class="section section-sm section-first bg-default text-md-left">
-        <div class="container">
-          <div class="row row-50 justify-content-center align-items-xl-center">
-            <div  class="col-md-10 col-lg-5 col-xl-6"><img src="images/gallery-image-12-420x308-01a.jpg" alt="" width="420" height="308"/>
-            </div>
-          
-                           <div  class="col-md-10 col-lg-5 col-xl-6"><img src="images/gallery-image-12-420x308-01b.jpg" alt="" width="420" height="308"/>
-                  </div>
-            </div>
-          </div>
-           <div class="container">
-       
-		<h4 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"> Where Legacy Meets Adventure: Create Lasting Memories and Strengthen Family Bonds.</h4>
-			<br><p style="color:#84635D;" class="icon solid  fa-users">
-We offer full retreat planning with unparalleled service, insider knowledge and exclusive perks for families that see the value in spending quality time together. Growing and learning as a family is essential to the success of a family-run business. We offer in-house Travel Advisor services to, from and within the chosen destination. Don’t forget the kids! We create children’s activities to keep the little ones interested and excited to meet other little ones. Enjoy bespoke experiences for the whole family along with tailored experiences for individuals who wish to incorporate me-time in addition to family-time. We provide business meeting coordination and educational programs to balance business and play.</p>
-					<br><a style="color:#84635D;"  href="https://bveventsgroup.COM/belavievoyagerflyer.pdf" target="_blank">Download our HNW PDF Flyer</a><br>
-					</div>
-					
-				</div>
-       </div>
-       </div>
-      </section>
-     
-
-    <!--	Instagrram wondertour-->
-      <section id="clients" class="section section-sm section-top-0 section-fluid section-relative bg-gray-4">
-        <div class="container-fluid">
-         <center> <h6 class="text-spacing-25 font-weight-normal title-opacity-8" style="color:#84635D;"class="gallery-title">Clients & Events Gallery</h6></center>
-          <!-- Owl Carousel-->
-          <div class="owl-carousel owl-classic owl-dots-secondary" data-items="1" data-sm-items="2" data-md-items="3" data-lg-items="4" data-xl-items="5" data-xxl-items="6" data-stage-padding="15" data-xxl-stage-padding="0" data-margin="30" data-autoplay="true" data-nav="true" data-dots="true">
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-8-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-             
-            </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-2-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              
-            </article>
-            
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-4-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              
-            </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-5-270x195.jpeg" alt="" width="270" height="195"/>
-              
-              
-            </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-6-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-             
-            </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-7-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-9-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-10-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-11-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-            </article>
-           
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-12-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-              </article>
-            <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-13-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-            </article>
-                <!-- Thumbnail Classic-->
-            <article class="thumbnail thumbnail-mary">
-              <div class="thumbnail-mary-figure"><img src="images/gallery-image-14-270x195.jpeg" alt="" width="270" height="195"/>
-              </div>
-            </article>
-          </div>
+    <section>
+      <div class="wrap retreat">
+        <div>
+          <h2>Curated family retreats for high-net-worth families</h2>
+          <p><strong>Where legacy meets adventure.</strong> We plan full retreats that help families spend quality time together and strengthen the bonds that a family business depends on.</p>
+          <ul>
+            <li>In-house travel advisor services to, from and within the destination</li>
+            <li>Children's activities, so the little ones meet other children</li>
+            <li>Tailored experiences for individuals who want time to themselves</li>
+            <li>Business meeting coordination and educational programs to balance business and play</li>
+          </ul>
+          <a class="btn btn-ghost" href="/belavievoyagerflyer.pdf" target="_blank" rel="noopener">Download our retreat flyer (PDF)</a>
         </div>
-      </section>
-
-
-
-           <!-- Page Footer-->
-      <footer class="section footer-corporate context-dark">
-        <div class="footer-corporate-inset">
-          <div class="container">
-            <div class="row row-40 justify-content-lg-between">
-              <div class="col-sm-6 col-md-12 col-lg-3 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInRight" data-wow-delay="0s">
-                    <h6 style="color:#84635D;" class="text-spacing-100 text-uppercase">Contact us</h6>
-                    <ul class="footer-contacts d-inline-block d-sm-block">
-                      <li>
-                        <div class="unit">
-                          <div class="unit-left"><span class="icon fa fa-phone"></span></div>
-                          <div style="color:#84635D;" class="unit-body"><a style="color:#84635D;" class="link-phone" href="tel:+17864014343">+1 786-401-4343</a></div>
-                        </div>
-                      </li>
-                      <li>
-                        <div class="unit">
-                          <div class="unit-left"><span class="icon fa fa-envelope"></span></div>
-                          <div class="unit-body"><a style="color:#84635D;" class="link-aemail" href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a></div>
-                        </div>
-                      </li>
-                      
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-5 col-lg-3 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInDown" data-wow-delay="0s">
-                    
-                    <!-- Post Minimal 2-->
-                    <article class="post post-minimal-2">
-                     
-                    
-                  </div>
-                </div>
-              </div>
-              <div class="col-sm-11 col-md-7 col-lg-5 col-xl-4">
-                <div class="oh-desktop">
-                  <div class="wow slideInLeft" data-wow-delay="0s">
-                    <h6 style="color:#84635D;" class="text-spacing-100 text-uppercase">Quick links</h6>
-                    <ul class="row-6 list-0 list-marked list-marked-md list-marked-secondary list-custom-2">
-                      <li style="color:#84635D;"><a href="index.html#about">About us</a></li>
-                      <li style="color:#84635D;"><a href="events.html">Events</a></li>
-                      <li style="color:#84635D;"><a href="admin.html">Administration</a></li>
-                      <li style="color:#84635D;"><a href="contact-us.html">Contact Us</a></li>
-                      
-                    </ul>
-                    <div class="group-md group-middle justify-content-sm-start"><a class="button button-lg button-primary button-ujarak" href="contact-us.html">Get in touch</a></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="pair">
+          <img src="/images/gallery-image-12-420x308-01a.jpg" alt="A family standing together on a beach at sunset" width="420" height="302" loading="lazy">
+          <img src="/images/gallery-image-12-420x308-01b.jpg" alt="A small boat on turquoise water" width="420" height="300" loading="lazy">
         </div>
-        <div class="footer-corporate-bottom-panel">
-          <div class="container">
-            <div class="row justfy-content-xl-space-berween row-10 align-items-md-center2">
-              <div class="col-sm-6 col-md-4 text-sm-right text-md-center">
-                <div>
-                  <ul class="list-inline list-inline-sm footer-social-list-2">
-                    
-                    <li><a style="color:#84635D;" class="icon fa fa-envelope" href="mailto:info@BVEventsGroup.com"> </a></li>
-                    <li><a style="color:#84635D;" class="icon fa fa-linkedin" href="https://www.linkedin.com/company/bveventsllc/" target="_blank"></a></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-4 order-sm-first">
-                <!-- Rights-->
-                <p class="rights"><span>&copy;&nbsp;</span><span style="color:#84635D;" class="copyright-year"></span><span>&nbsp;</span><span style="color:#84635D;">BV Events, LLC. All Rights Reserved.</span> </p>
-              </div>
-              <div class="col-sm-6 col-md-4 text-md-right">
-                <p style="color:#84635D;" class="rights"><a href="privacy.html">Privacy Policy</a></p>
-              </div>
-            </div>
-          </div>
+      </div>
+    </section>
+
+    <section class="close on-light" id="contact">
+      <div class="wrap">
+        <div>
+        <h2>Tell us about your event</h2>
+        <p>Tell us the event, the date and roughly how many people. We reply within one business day with a few questions, not a sales script.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:info@BVEventsGroup.com?subject=Event%20inquiry&amp;body=Organization%3A%0D%0AEvent%20type%3A%0D%0AApproximate%20date%3A%0D%0AApproximate%20number%20of%20attendees%3A%0D%0AWhat%20we%20need%20help%20with%3A">Email BV Events</a>
         </div>
-      </footer>
+        <p class="fine">Prefer to write directly? Use <a href="mailto:info@BVEventsGroup.com">info@BVEventsGroup.com</a>.</p>
+        </div>
+        <div class="talk">
+          <p>Prefer to talk?</p>
+          <a href="tel:+17864014343">786-401-4343</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="stickybar"><a class="btn btn-primary" href="#contact">Request a quote</a></div>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2027 BV Events, LLC</span>
+      <span><a href="https://www.bveventsgroup.com/">bveventsgroup.com</a> &nbsp; <a href="/privacy.html">Privacy policy</a></span>
     </div>
-    <!-- Global Mailform Output-->
-    <div class="snackbars" id="form-output-global"></div>
-    <!-- Javascript-->
-    <script src="js/core.min.js"></script>
-    <script src="js/script.js"></script>
-  </body>
+  </footer>
+</body>
 </html>
